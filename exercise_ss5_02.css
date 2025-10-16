@@ -1,0 +1,41 @@
+.parent{
+ 
+   color: white;
+   
+}
+.item{
+    width: 200px;
+   height: 20pxs;
+    background-color: black;
+    margin-bottom: 10px;
+      opacity: 0.3;
+}
+
+.item:nth-last-of-type(1){
+   
+   padding: 10px;
+
+
+ 
+}
+
+.item:nth-last-of-type(2){
+   
+   padding: 10px;
+}
+
+.item:nth-last-of-type(3){
+   
+   padding: 10px;
+}
+
+.item:nth-last-of-type(4){
+   
+   padding: 10px;
+}
+
+.parent:hover .item:nth-last-of-type(4){
+    background-color: rgb(159, 56, 56);
+     opacity: 1;
+     transition: 2s ease-in;
+}
